@@ -115,8 +115,8 @@ Parent Network: `192.168.64.0/24`
 | BO LAN Gateway | 192.168.64.97 | /27 |
 | HO-BO WAN (HO side) | 192.168.64.161 | /30 |
 | HO-BO WAN (BO side) | 192.168.64.162 | /30 |
-| HO-ISP (HO side) | 209.165.200.1 | /30 |
-| HO-ISP (ISP side) | 209.165.200.2 | /30 |
+| HO-ISP (HO side) | 198.51.100.1 | /30 |
+| HO-ISP (ISP side) | 198.51.100.2 | /30 |
 | DHCP Server | 192.168.64.130 | /28 |
 | RADIUS Server | 192.168.64.131 | /28 |
 | WLC (BroSisWLC) | 192.168.64.66 | /27 |
