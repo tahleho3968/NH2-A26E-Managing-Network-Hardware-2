@@ -1,19 +1,5 @@
 # Managing Network Hardware 2 – END Project (CNH2/A26E)
 
-## Project Overview
-
-| | |
-|---|---|
-| **Module Name** | Managing Network Hardware 2 |
-| **Module Code** | C8-NH2-11 |
-| **Assessment** | END Paper (CNH2/A26E) |
-| **Semester** | Jan-Jun 2026 |
-| **Total Marks** | 100 |
-| **Duration** | 48 Hours |
-| **Submission Date** | 13 May 2026 |
-
----
-
 ## Project Description
 
 This project involves the design, configuration, and implementation of a secure and scalable enterprise network for **Brothers&Sisters Retail**, connecting its Head Office (HO) and Branch Office (BO). The network includes:
@@ -25,17 +11,6 @@ This project involves the design, configuration, and implementation of a secure 
 - NAT/PAT for internet access
 - ACLs for departmental security
 - Layer 2 security features (port security, DHCP snooping, ARP inspection)
-
----
-
-## Student Information
-
-| | |
-|---|---|
-| **Name** | [Your Full Name] |
-| **Student Number** | [Your Student Number] |
-| **Surname** | [Your Surname] |
-| **Submission Date** | 13 May 2026 |
 
 ---
 
