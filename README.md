@@ -277,10 +277,8 @@ To recreate the configuration, follow the detailed steps in:
 
 ## Author
 
-**Network Engineer**  
-Brothers&Sisters Retail  
+**Tahleho Paki**  
 *Managing Network Hardware 2 – END Project*  
-Submission Date: 13 May 2026
 
 ---
 
@@ -288,13 +286,12 @@ Submission Date: 13 May 2026
 
 - Cisco Packet Tracer 8.2.2+
 - Faculty of Engineering and Technology
-- Turnitin Submission Platform
 
 ---
 
 ## License
 
-This project is for educational purposes only. All rights reserved.
+This project shows my ability to design and configure the network. All rights reserved.
 
 ---
 
